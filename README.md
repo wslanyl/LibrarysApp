@@ -1,2 +1,2 @@
 # LibrarysApp
-App React Native com tsx com API 
+App React Native tsx com API 
